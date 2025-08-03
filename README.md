@@ -1,0 +1,1 @@
+This is a simple program made using HTML5 that I created to recommend some of my favorite Netflix movies and shows. The recommendations are divided into three categories: Romance, Action, and Reality Show. The page includes a fun and personal introduction and organized lists of movies with links to Netflix. I hope you guys enjoyed it!
